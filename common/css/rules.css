@@ -1,0 +1,264 @@
+.rules {
+  padding: 100px 0;
+  overflow: hidden; }
+  @media (max-width: 1399px) {
+    .rules {
+      padding: 60px 0; } }
+  @media (max-width: 991px) {
+    .rules {
+      padding: 40px 0; } }
+  .rules-action {
+    padding: 20px 130px 55px;
+    position: relative; }
+    @media (max-width: 1399px) {
+      .rules-action {
+        padding: 20px 0 55px; } }
+    @media (max-width: 991px) {
+      .rules-action {
+        padding: 20px 0; } }
+    .rules-action--point {
+      display: -webkit-box;
+      display: -ms-flexbox;
+      display: flex;
+      -webkit-box-align: center;
+          -ms-flex-align: center;
+              align-items: center;
+      padding: 55px 0;
+      position: relative; }
+      @media (max-width: 991px) {
+        .rules-action--point {
+          padding: 25px 0; } }
+      .rules-action--point-ico {
+        width: 80px;
+        margin-right: 20px;
+        opacity: 0.5;
+        -webkit-transition: 0.25s;
+        transition: 0.25s; }
+        @media (max-width: 991px) {
+          .rules-action--point-ico {
+            width: 70px; } }
+      .rules-action--point-about {
+        width: calc(50% - 100px);
+        padding-right: 110px;
+        opacity: 0.5;
+        -webkit-transition: 0.25s;
+        transition: 0.25s; }
+        @media (max-width: 991px) {
+          .rules-action--point-about {
+            padding-right: 50px; } }
+        .rules-action--point-about-title {
+          font-weight: 600;
+          font-size: 28px;
+          margin-bottom: 10px; }
+          @media (max-width: 1599px) {
+            .rules-action--point-about-title {
+              font-size: 24px; } }
+          @media (max-width: 991px) {
+            .rules-action--point-about-title {
+              font-size: 21px; } }
+          @media (max-width: 499px) {
+            .rules-action--point-about-title {
+              font-size: 17px; } }
+        .rules-action--point-about-time {
+          font-size: 16px;
+          line-height: 1;
+          color: #3A9C3E;
+          padding: 4px 8px 5px 8px;
+          border-radius: 8px;
+          border: 1px solid #3A9C3E;
+          display: -webkit-inline-box;
+          display: -ms-inline-flexbox;
+          display: inline-flex;
+          margin-bottom: 10px; }
+          @media (max-width: 499px) {
+            .rules-action--point-about-time {
+              font-size: 14px; } }
+        .rules-action--point-about-text {
+          font-size: 18px;
+          font-weight: 300; }
+          @media (max-width: 1599px) {
+            .rules-action--point-about-text {
+              font-size: 16px; } }
+          @media (max-width: 499px) {
+            .rules-action--point-about-text {
+              font-size: 14px; } }
+      .rules-action--point-number {
+        font-size: 100px;
+        line-height: 1;
+        font-weight: 500;
+        color: #DADADA;
+        padding: 0 110px;
+        position: relative;
+        z-index: 2;
+        -webkit-transition: 0.25s;
+        transition: 0.25s; }
+        .rules-action--point-number:before {
+          content: '';
+          position: absolute;
+          left: -10px;
+          top: calc(50% - 10px);
+          width: 20px;
+          height: 20px;
+          background-color: #DADADA;
+          border-radius: 50%;
+          -webkit-transition: 0.25s;
+          transition: 0.25s; }
+        @media (max-width: 991px) {
+          .rules-action--point-number {
+            padding: 0 80px 0 0;
+            font-size: 75px; }
+            .rules-action--point-number:before {
+              left: 106px; } }
+        @media (max-width: 767px) {
+          .rules-action--point-number:before {
+            width: 14px;
+            height: 14px;
+            top: calc(50% - 7px);
+            left: 85px; } }
+        @media (max-width: 499px) {
+          .rules-action--point-number:before {
+            width: 12px;
+            height: 12px;
+            top: calc(50% - 5px);
+            left: inherit;
+            right: -15px;
+            display: none; } }
+      .rules-action--point.reverse {
+        -webkit-box-orient: horizontal;
+        -webkit-box-direction: reverse;
+            -ms-flex-direction: row-reverse;
+                flex-direction: row-reverse; }
+        @media (max-width: 991px) {
+          .rules-action--point.reverse {
+            -webkit-box-orient: horizontal;
+            -webkit-box-direction: normal;
+                -ms-flex-direction: row;
+                    flex-direction: row; } }
+        .rules-action--point.reverse .rules-action--point-ico {
+          margin-right: 0;
+          margin-left: 20px; }
+          @media (max-width: 991px) {
+            .rules-action--point.reverse .rules-action--point-ico {
+              margin-right: 20px;
+              margin-left: 0; } }
+        .rules-action--point.reverse .rules-action--point-about {
+          padding-right: 0;
+          padding-left: 110px; }
+          @media (max-width: 991px) {
+            .rules-action--point.reverse .rules-action--point-about {
+              padding-left: 0; } }
+        .rules-action--point.reverse .rules-action--point-number:before {
+          left: inherit;
+          right: -10px; }
+        @media (max-width: 991px) {
+          .rules-action--point.reverse .rules-action--point-number:before {
+            left: 106px;
+            right: inherit; } }
+        @media (max-width: 767px) {
+          .rules-action--point.reverse .rules-action--point-number:before {
+            left: 85px; } }
+        @media (max-width: 499px) {
+          .rules-action--point.reverse .rules-action--point-number:before {
+            left: inherit;
+            right: -15px;
+            display: none; } }
+      @media (max-width: 991px) {
+        .rules-action--point-ico {
+          -webkit-box-ordinal-group: 3;
+              -ms-flex-order: 2;
+                  order: 2;
+          margin-left: 0;
+          -ms-flex-negative: 0;
+              flex-shrink: 0; }
+        .rules-action--point-about {
+          -webkit-box-ordinal-group: 4;
+              -ms-flex-order: 3;
+                  order: 3;
+          padding-right: 0;
+          width: auto; }
+        .rules-action--point-number {
+          -webkit-box-ordinal-group: 2;
+              -ms-flex-order: 1;
+                  order: 1; } }
+      @media (max-width: 767px) {
+        .rules-action--point-ico {
+          width: 50px; }
+        .rules-action--point-number {
+          font-size: 50px; } }
+      @media (max-width: 499px) {
+        .rules-action--point-ico {
+          width: 40px; }
+        .rules-action--point-number {
+          position: absolute;
+          right: 0;
+          top: 20px;
+          padding: 0;
+          font-size: 40px; }
+        .rules-action--point-about-title {
+          padding-right: 55px; } }
+    .rules-action--progressbar {
+      position: absolute;
+      width: 4px;
+      left: calc(50% - 2px); }
+      .rules-action--progressbar:before {
+        content: '';
+        position: absolute;
+        left: 1px;
+        top: 0;
+        border-right: 2px dashed #DADADA;
+        width: 2px;
+        height: 100%; }
+      @media (max-width: 991px) {
+        .rules-action--progressbar {
+          left: 114px; } }
+      @media (max-width: 767px) {
+        .rules-action--progressbar {
+          left: 90px; } }
+      @media (max-width: 499px) {
+        .rules-action--progressbar {
+          display: none;
+          left: calc(100% + 7px); }
+          .rules-action--progressbar:before {
+            top: -20px;
+            border-width: 1px; } }
+
+.rules-action--point.last .rules-action--point-number:after {
+  content: '';
+  position: absolute;
+  right: -10px;
+  top: calc(50% + 10px);
+  width: 20px;
+  height: 30px;
+  background-color: #F5F5F7; }
+  @media (max-width: 767px) {
+    .rules-action--point.last .rules-action--point-number:after {
+      right: inherit;
+      left: 85px;
+      top: calc(50% + 7px); } }
+
+.rules-action--point.active .rules-action--point-number {
+  color: #3A9C3E;
+  -webkit-transition: 0.25s;
+  transition: 0.25s; }
+  .rules-action--point.active .rules-action--point-number:before {
+    background-color: #3A9C3E;
+    -webkit-transition: 0.25s;
+    transition: 0.25s; }
+.rules-action--point.active .rules-action--point-ico,
+.rules-action--point.active .rules-action--point-about {
+  opacity: 1;
+  -webkit-transition: 0.25s;
+  transition: 0.25s; }
+
+.js-progressbar--line {
+  width: 4px;
+  background-color: #3A9C3E;
+  height: 0;
+  position: relative;
+  -webkit-transition: 0.25s;
+  transition: 0.25s; }
+  @media (max-width: 499px) {
+    .js-progressbar--line {
+      top: -20px;
+      width: 3px;
+      margin-left: 1px; } }

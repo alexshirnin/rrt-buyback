@@ -1,0 +1,151 @@
+body {
+  font-family: 'Exo 2', sans-serif;
+  font-size: 16px;
+  font-weight: normal;
+  height: auto;
+  margin: 0 auto;
+  background-color: #fff;
+  color: #333;
+  line-height: 1.1;
+}
+.fp-enabled body{
+  margin: 0 auto!important;
+}
+sup{
+  font-size: 75%;
+}
+picture{
+  display: flex;
+  flex-direction: column;
+}
+strong{
+  font-weight: 700;
+}
+a{
+  color: inherit;
+}
+i{
+  font-style: italic;
+}
+.container-fluid{
+  max-width: 2560px;
+}
+.rel{
+  position: relative;
+}
+.color-dark{
+  color: #333;
+}
+.color-white{
+  color: #fff;
+}
+.color-green{
+  color: #3A9C3E;
+}
+.color-grey{
+  color: #7D8082;
+}
+.bg-white{
+  background-color: #fff;
+}
+.bg-dark{
+  background-color: #333!important;
+}
+.bg-gray{
+  background-color: #808080;
+}
+.bg-lightgray{
+  background-color: #F5F5F7;
+}
+.size-35{
+  font-size: 35px;
+  @media (max-width: 1399px) {
+    font-size: 27px;
+  }
+  @media (max-width: 767px) {
+    font-size: 20px;
+  }
+}
+.size-50{
+  font-size: 50px;
+  font-weight: 300;
+  @media (max-width: 1366px) {
+    font-size: 35px;
+  }
+  @media (max-width: 767px) {
+    font-size: 20px;
+  }
+}
+
+.section-title{
+  font-size: 44px;
+  margin-bottom: 24px;
+  font-weight: 600;
+  @media (max-width: 1366px) {
+    font-size: 38px;
+  }
+  @media (max-width: 767px) {
+    font-size: 32px;
+  }
+}
+
+.section-text{
+  font-size: 16px;
+}
+
+.page-btn{
+  font-size: 16px;
+  line-height: 1;
+  font-weight: 500;
+  text-align: center;
+  border-radius: 8px;
+  text-decoration: none;
+  padding: 12px 32px 14px;
+  border: 1px solid transparent;
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.25s;
+  &.button-green{
+    color: #fff;
+    background-color: #3A9C3E;
+    &:hover{
+      background-color: #2e7d32;
+      transition: 0.25s;
+    }
+    &:active{
+      background-color: #256428;
+      transition: 0.25s;
+    }
+  }
+  &.button-white{
+    color: #fff;
+    border-color: #fff;
+    &:hover{
+      background-color: #fff;
+      color: #333;
+      border-color: #fff;
+      transition: 0.25s;
+    }
+  }
+}
+
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1320px;
+  }
+}
+@media (min-width: 1600px) {
+  .container {
+    max-width: 1520px;
+  }
+}
+
+
+ol{
+  margin-left: 20px;
+  li{
+    list-style-type: decimal;
+    margin-bottom: 5px;
+  }
+}

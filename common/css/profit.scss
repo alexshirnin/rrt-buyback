@@ -1,0 +1,188 @@
+.profit{
+  padding: 100px 0;
+  @media (max-width: 1399px) {
+    padding: 60px 0;
+  }
+  @media (max-width: 991px) {
+    padding: 40px 0;
+  }
+
+  &-table{
+    padding: 50px 94px 0;
+    &--head,
+    &--body,
+    &--footer{
+      display: flex;
+      &-th,
+      &-td{
+        width: calc((100% / 3) - 10px);
+        min-height: 94px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        flex-direction: column;
+        margin: 0 5px;
+        padding: 10px;
+      }
+    }
+    &--head{
+      &-th {
+        font-weight: 600;
+        margin: 0 5px;
+        &.green {
+          border-left: 1px solid #BAE0BB;
+          border-right: 1px solid #BAE0BB;
+          border-top: 1px solid #BAE0BB;
+          border-bottom: 1px solid #EEEEEE;
+          background-color: #F7FCF7;
+          border-radius: 10px 10px 0 0;
+        }
+        &.red {
+          border-bottom: 1px solid #EEEEEE;
+        }
+      }
+    }
+    &--body{
+      &-td{
+        font-weight: 300;
+        font-size: 14px;
+        &.td1{
+          font-size: 18px;
+          text-align: left;
+          align-items: flex-start;
+        }
+        &.green{
+          border-left: 1px solid #BAE0BB;
+          border-right: 1px solid #BAE0BB;
+          border-bottom: 1px solid #EEEEEE;
+          background-color: #F7FCF7;
+        }
+        &.red{
+          border-bottom: 1px solid #EEEEEE;
+        }
+        &-text{
+          margin-top: 10px;
+        }
+      }
+      &.sale-term{
+        .profit-table--body-td-text{
+          font-size: 16px;
+          font-weight: 500;
+          padding: 10px 16px;
+          border: 1px solid transparent;
+          border-radius: 10px;
+          line-height: 1;
+        }
+        .green{
+          .profit-table--body-td-text{
+            color: #3A9C3E;
+            border-color: #3A9C3E;
+          }
+        }
+        .red{
+          .profit-table--body-td-text{
+            color: #808080;
+            border-color: #808080;
+          }
+        }
+      }
+    }
+    &--footer{
+      &-td {
+        min-height: 40px;
+        height: 40px;
+        &.green {
+          border-left: 1px solid #BAE0BB;
+          border-right: 1px solid #BAE0BB;
+          border-bottom: 1px solid #BAE0BB;
+          background-color: #F7FCF7;
+          border-radius: 0 0 10px 10px;
+        }
+      }
+    }
+  }
+
+  @media (max-width: 1399px) {
+    &-table {
+      padding: 30px 0 0;
+      &--body {
+        &-td.td1 {
+          font-size: 16px;
+        }
+      }
+    }
+  }
+  @media (max-width: 1199px) {
+    &-table {
+      padding: 30px 0 0;
+      &--head {
+        &-th {
+          min-height: 65px;
+        }
+      }
+      &--body {
+        &-td {
+          min-height: 60px;
+          img{
+            width: 30px;
+            height: auto;
+          }
+        }
+      }
+      &--footer{
+        &-td {
+          min-height: 20px;
+          height: 20px;
+        }
+      }
+    }
+  }
+
+  @media (max-width: 767px) {
+    &-table {
+      &--head{
+        &-th{
+          width: 50%;
+        }
+      }
+      &--body {
+        position: relative;
+        &-td {
+          width: 50%;
+          padding-top: 50px;
+          padding-bottom: 20px;
+          &.td1 {
+            position: absolute;
+            width: calc(100% - 2px);
+            top: -1px;
+            padding: 5px 10px;
+            min-height: auto;
+            left: 1px;
+            text-align: center;
+            display: block;
+            font-weight: 500;
+            background-color: #f7fcf7;
+            font-size: 15px;
+            border-top: 1px solid #bae0bb;
+          }
+        }
+        &.sale-term{
+          .profit-table--body-td:not(.td1){
+            padding-top: 40px;
+          }
+        }
+      }
+      &--head .th1,
+      &--footer .td1{
+        display: none;
+      }
+      &--footer{
+        &-td{
+          width: 50%;
+        }
+      }
+    }
+
+  }
+}

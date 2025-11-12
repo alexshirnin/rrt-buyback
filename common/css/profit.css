@@ -1,0 +1,131 @@
+.profit {
+  padding: 100px 0; }
+  @media (max-width: 1399px) {
+    .profit {
+      padding: 60px 0; } }
+  @media (max-width: 991px) {
+    .profit {
+      padding: 40px 0; } }
+  .profit-table {
+    padding: 50px 94px 0; }
+    .profit-table--head, .profit-table--body, .profit-table--footer {
+      display: -webkit-box;
+      display: -ms-flexbox;
+      display: flex; }
+      .profit-table--head-th, .profit-table--head-td, .profit-table--body-th, .profit-table--body-td, .profit-table--footer-th, .profit-table--footer-td {
+        width: calc((100% / 3) - 10px);
+        min-height: 94px;
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-align: center;
+            -ms-flex-align: center;
+                align-items: center;
+        -webkit-box-pack: center;
+            -ms-flex-pack: center;
+                justify-content: center;
+        text-align: center;
+        -webkit-box-orient: vertical;
+        -webkit-box-direction: normal;
+            -ms-flex-direction: column;
+                flex-direction: column;
+        margin: 0 5px;
+        padding: 10px; }
+    .profit-table--head-th {
+      font-weight: 600;
+      margin: 0 5px; }
+      .profit-table--head-th.green {
+        border-left: 1px solid #BAE0BB;
+        border-right: 1px solid #BAE0BB;
+        border-top: 1px solid #BAE0BB;
+        border-bottom: 1px solid #EEEEEE;
+        background-color: #F7FCF7;
+        border-radius: 10px 10px 0 0; }
+      .profit-table--head-th.red {
+        border-bottom: 1px solid #EEEEEE; }
+    .profit-table--body-td {
+      font-weight: 300;
+      font-size: 14px; }
+      .profit-table--body-td.td1 {
+        font-size: 18px;
+        text-align: left;
+        -webkit-box-align: start;
+            -ms-flex-align: start;
+                align-items: flex-start; }
+      .profit-table--body-td.green {
+        border-left: 1px solid #BAE0BB;
+        border-right: 1px solid #BAE0BB;
+        border-bottom: 1px solid #EEEEEE;
+        background-color: #F7FCF7; }
+      .profit-table--body-td.red {
+        border-bottom: 1px solid #EEEEEE; }
+      .profit-table--body-td-text {
+        margin-top: 10px; }
+    .profit-table--body.sale-term .profit-table--body-td-text {
+      font-size: 16px;
+      font-weight: 500;
+      padding: 10px 16px;
+      border: 1px solid transparent;
+      border-radius: 10px;
+      line-height: 1; }
+    .profit-table--body.sale-term .green .profit-table--body-td-text {
+      color: #3A9C3E;
+      border-color: #3A9C3E; }
+    .profit-table--body.sale-term .red .profit-table--body-td-text {
+      color: #808080;
+      border-color: #808080; }
+    .profit-table--footer-td {
+      min-height: 40px;
+      height: 40px; }
+      .profit-table--footer-td.green {
+        border-left: 1px solid #BAE0BB;
+        border-right: 1px solid #BAE0BB;
+        border-bottom: 1px solid #BAE0BB;
+        background-color: #F7FCF7;
+        border-radius: 0 0 10px 10px; }
+  @media (max-width: 1399px) {
+    .profit-table {
+      padding: 30px 0 0; }
+      .profit-table--body-td.td1 {
+        font-size: 16px; } }
+  @media (max-width: 1199px) {
+    .profit-table {
+      padding: 30px 0 0; }
+      .profit-table--head-th {
+        min-height: 65px; }
+      .profit-table--body-td {
+        min-height: 60px; }
+        .profit-table--body-td img {
+          width: 30px;
+          height: auto; }
+      .profit-table--footer-td {
+        min-height: 20px;
+        height: 20px; } }
+  @media (max-width: 767px) {
+    .profit-table--head-th {
+      width: 50%; }
+    .profit-table--body {
+      position: relative; }
+      .profit-table--body-td {
+        width: 50%;
+        padding-top: 50px;
+        padding-bottom: 20px; }
+        .profit-table--body-td.td1 {
+          position: absolute;
+          width: calc(100% - 2px);
+          top: -1px;
+          padding: 5px 10px;
+          min-height: auto;
+          left: 1px;
+          text-align: center;
+          display: block;
+          font-weight: 500;
+          background-color: #f7fcf7;
+          font-size: 15px;
+          border-top: 1px solid #bae0bb; }
+      .profit-table--body.sale-term .profit-table--body-td:not(.td1) {
+        padding-top: 40px; }
+    .profit-table--head .th1, .profit-table--footer .td1 {
+      display: none; }
+    .profit-table--footer-td {
+      width: 50%; } }

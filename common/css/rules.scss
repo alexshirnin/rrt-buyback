@@ -1,0 +1,293 @@
+.rules{
+  padding: 100px 0;
+  overflow: hidden;
+  @media (max-width: 1399px) {
+    padding: 60px 0;
+  }
+  @media (max-width: 991px) {
+    padding: 40px 0;
+  }
+  &-action{
+    padding: 20px 130px 55px;
+    position: relative;
+
+    @media (max-width: 1399px) {
+      padding: 20px 0 55px;
+    }
+    @media (max-width: 991px) {
+      padding: 20px 0;
+    }
+    &--point{
+      display: flex;
+      align-items: center;
+      padding: 55px 0;
+      position: relative;
+      @media (max-width: 991px) {
+        padding: 25px 0;
+      }
+
+      &-ico{
+        width: 80px;
+        margin-right: 20px;
+        opacity: 0.5;
+        transition: 0.25s;
+        @media (max-width: 991px) {
+          width: 70px;
+        }
+      }
+      &-about{
+        width: calc(50% - 100px);
+        padding-right: 110px;
+        opacity: 0.5;
+        transition: 0.25s;
+        @media (max-width: 991px) {
+          padding-right: 50px;
+        }
+        &-title{
+          font-weight: 600;
+          font-size: 28px;
+          margin-bottom: 10px;
+          @media (max-width: 1599px) {
+            font-size: 24px;
+          }
+          @media (max-width: 991px) {
+            font-size: 21px;
+          }
+          @media (max-width: 499px) {
+            font-size: 17px;
+          }
+        }
+        &-time{
+          font-size: 16px;
+          line-height: 1;
+          color: #3A9C3E;
+          padding: 4px 8px 5px 8px;
+          border-radius: 8px;
+          border: 1px solid #3A9C3E;
+          display: inline-flex;
+          margin-bottom: 10px;
+          @media (max-width: 499px) {
+            font-size: 14px;
+          }
+        }
+        &-text{
+          font-size: 18px;
+          font-weight: 300;
+          @media (max-width: 1599px) {
+            font-size: 16px;
+          }
+          @media (max-width: 499px) {
+            font-size: 14px;
+          }
+        }
+      }
+      &-number{
+        font-size: 100px;
+        line-height: 1;
+        font-weight: 500;
+        color: #DADADA;
+        padding: 0 110px;
+        position: relative;
+        z-index: 2;
+        transition: 0.25s;
+        &:before{
+          content: '';
+          position: absolute;
+          left: -10px;
+          top: calc(50% - 10px);
+          width: 20px;
+          height: 20px;
+          background-color: #DADADA;
+          border-radius: 50%;
+          transition: 0.25s;
+        }
+        @media (max-width: 991px) {
+          padding: 0 80px 0 0;
+          font-size: 75px;
+          &:before{
+            left: 106px;
+          }
+        }
+        @media (max-width: 767px) {
+          &:before{
+            width: 14px;
+            height: 14px;
+            top: calc(50% - 7px);
+            left: 85px;
+          }
+        }
+        @media (max-width: 499px) {
+          &:before{
+            width: 12px;
+            height: 12px;
+            top: calc(50% - 5px);
+            left: inherit;
+            right: -15px;
+            display: none;
+          }
+        }
+      }
+      &.reverse{
+        flex-direction: row-reverse;
+        @media (max-width: 991px) {
+          flex-direction: row;
+        }
+        .rules-action--point-ico{
+          margin-right: 0;
+          margin-left: 20px;
+          @media (max-width: 991px) {
+            margin-right: 20px;
+            margin-left: 0;
+          }
+        }
+        .rules-action--point-about{
+          padding-right: 0;
+          padding-left: 110px;
+          @media (max-width: 991px) {
+            padding-left: 0;
+          }
+        }
+        .rules-action--point-number{
+          &:before{
+            left: inherit;
+            right: -10px;
+          }
+          @media (max-width: 991px) {
+            &:before{
+              left: 106px;
+              right: inherit;
+            }
+          }
+          @media (max-width: 767px) {
+            &:before{
+              left: 85px;
+            }
+          }
+          @media (max-width: 499px) {
+            &:before{
+              left: inherit;
+              right: -15px;
+              display: none;
+            }
+          }
+        }
+      }
+
+      @media (max-width: 991px) {
+        &-ico{
+          order: 2;
+          margin-left: 0;
+          flex-shrink: 0;
+        }
+        &-about{
+          order: 3;
+          padding-right: 0;
+          width: auto;
+        }
+        &-number{
+          order: 1;
+        }
+      }
+      @media (max-width: 767px) {
+        &-ico{
+          width: 50px;
+        }
+        &-number{
+          font-size: 50px;
+        }
+      }
+      @media (max-width: 499px) {
+        &-ico{
+          width: 40px;
+        }
+        &-number{
+          position: absolute;
+          right: 0;
+          top: 20px;
+          padding: 0;
+          font-size: 40px;
+        }
+        &-about{
+          &-title{
+            padding-right: 55px;
+          }
+        }
+      }
+    }
+
+    &--progressbar{
+      position: absolute;
+      width: 4px;
+      left: calc(50% - 2px);
+      &:before{
+        content: '';
+        position: absolute;
+        left: 1px;
+        top: 0;
+        border-right: 2px dashed #DADADA;
+        width: 2px;
+        height: 100%;
+      }
+      @media (max-width: 991px) {
+        left: 114px;
+      }
+      @media (max-width: 767px) {
+        left: 90px;
+      }
+      @media (max-width: 499px) {
+        display: none;
+        left: calc(100% + 7px);
+        &:before{
+          top: -20px;
+          border-width: 1px;
+        }
+      }
+    }
+  }
+}
+
+  .rules-action--point.last{
+    .rules-action--point-number:after{
+      content: '';
+      position: absolute;
+      right: -10px;
+      top: calc(50% + 10px);
+      width: 20px;
+      height: 30px;
+      background-color: #F5F5F7;
+      @media (max-width: 767px) {
+        right: inherit;
+        left: 85px;
+        top: calc(50% + 7px);
+      }
+    }
+  }
+
+.rules-action--point.active{
+  .rules-action--point-number {
+    color: #3A9C3E;
+    transition: 0.25s;
+    &:before {
+      background-color: #3A9C3E;
+      transition: 0.25s;
+    }
+  }
+  .rules-action--point-ico,
+  .rules-action--point-about{
+    opacity: 1;
+    transition: 0.25s;
+  }
+}
+
+.js-progressbar--line{
+  width: 4px;
+  background-color: #3A9C3E;
+  height: 0;
+  position: relative;
+  transition: 0.25s;
+  @media (max-width: 499px) {
+    top: -20px;
+    width: 3px;
+    margin-left: 1px;
+  }
+}

@@ -1,0 +1,64 @@
+.advantages{
+  padding: 100px 0;
+  @media (max-width: 1399px) {
+    padding: 60px 0;
+  }
+  @media (max-width: 991px) {
+    padding: 40px 0;
+  }
+  &-list {
+    display: flex;
+    width: calc(100% + 30px);
+    margin: 50px -15px 0;
+    &--point {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      margin: 0 12px;
+      width: 25%;
+      &-title{
+        font-weight: 600;
+        font-size: 28px;
+        margin-bottom: 10px;
+      }
+      &-text{
+        font-weight: 300;
+        font-size: 18px;
+      }
+    }
+    @media (max-width: 1599px) {
+      &--point {
+        &-title {
+          font-size: 24px;
+        }
+
+        &-text {
+          font-size: 16px;
+        }
+      }
+    }
+    @media (max-width: 991px) {
+      flex-wrap: wrap;
+      margin-top: 0;
+      &--point {
+        width: calc(50% - 20px);
+        margin: 15px 10px;
+        &-title{
+          font-size: 21px;
+          margin-bottom: 5px;
+        }
+      }
+    }
+    @media (max-width: 599px) {
+      padding-top: 20px;
+      width: 100%;
+      margin-left: 0;
+      margin-right: 0;
+      &--point {
+        width: 100%;
+        margin: 0 0 30px 0;
+      }
+    }
+  }
+}

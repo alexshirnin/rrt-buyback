@@ -1,0 +1,130 @@
+@media (min-width: 800px) {
+  .modal-dialog {
+    max-width: 690px;
+  }
+}
+.modal{
+  &-content{
+    border-radius: 10px;
+  }
+  &-header{
+    padding: 30px 30px 0 30px;
+    border: 0;
+    @media (max-width: 499px) {
+      padding: 15px 15px 0 15px;
+    }
+  }
+  &-body{
+    padding: 0 30px 30px 30px;
+    @media (max-width: 499px) {
+      padding: 0 15px 30px 15px;
+    }
+  }
+  &-title{
+    font-size: 32px;
+    font-weight: 500;
+    line-height: 1;
+    margin-bottom: 10px;
+    @media (max-width: 1366px) {
+      font-size: 27px;
+    }
+    @media (max-width: 767px) {
+      font-size: 24px;
+    }
+  }
+  &-subtitle{
+    margin-bottom: 30px;
+    @media (max-width: 699px) {
+      margin-bottom: 15px;
+      font-size: 14px;
+    }
+  }
+  &-button{
+    .page-btn{
+      padding: 11px 24px 13px 24px;
+      width: 300px;
+      text-align: center;
+      justify-content: center;
+      @media (max-width: 499px) {
+        width: 100%;
+      }
+    }
+
+  }
+  &-form{
+    &--wrap{
+      display: flex;
+      width: calc(100% + 20px);
+      margin: 0 -10px 20px;
+      @media (max-width: 699px) {
+        flex-wrap: wrap;
+        width: 100%;
+        margin: 0;
+      }
+    }
+  }
+  &-input{
+    margin: 0 10px;
+    width: calc(50% - 20px);
+    @media (max-width: 699px) {
+      width: 100%;
+      margin: 0 0 15px;
+    }
+    input{
+      border: 1px solid #DADADA;
+      border-radius: 8px;
+      padding: 9px 16px;
+      width: 100%;
+      font-size: 15px;
+    }
+  }
+
+  &-check{
+    display: flex;
+    align-items: flex-start;
+    font-size: 12px;
+    font-weight: 300;
+    margin-bottom: 30px;
+    a{
+      color: #3A9C3E;
+    }
+    input[type=checkbox] {
+      display: none;
+    }
+    input[type=checkbox] + label{
+      position: relative;
+      padding-left: 20px;
+      &:before{
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 14px;
+        height: 14px;
+        border-radius: 4px;
+        border: 1px solid #ccc;
+        flex-shrink: 0;
+      }
+    }
+    input[type=checkbox]:checked + label{
+      &:before{
+        background-color: #3A9C3E;
+        background-image: url('../img/ico-check.svg');
+        background-repeat: no-repeat;
+        background-position: 50% 50%;
+        border-color: #3A9C3E;
+      }
+    }
+  }
+}
+
+
+.modal-button button:disabled{
+  opacity: 0.5;
+  transition: none;
+  cursor: no-drop;
+  &:hover{
+    background-color: #3A9C3E;
+    color: #fff;
+  }
+}
